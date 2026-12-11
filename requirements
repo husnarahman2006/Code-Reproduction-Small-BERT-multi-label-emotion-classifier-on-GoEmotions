@@ -1,0 +1,7 @@
+torch
+transformers
+unidecode
+scikit-learn
+pandas
+numpy
+matplotlib
